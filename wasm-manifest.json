@@ -1,0 +1,11 @@
+[
+  {"path": "/Dioramas/Content/Paks/Dioramas-Wasm.pak", "url": "Dioramas/Content/Paks/Dioramas-Wasm.pak", "size": 9198543, "sha1": "a7bb49144c4d9d9060cf718b03e09ad1040be2d0"},
+  {"path": "/Dioramas/Content/Paks/Dioramas-Wasm.ucas", "url": "Dioramas/Content/Paks/Dioramas-Wasm.ucas", "size": 159232544, "sha1": "9059d2181ca4dc94f796044e7887d2b28959ce51"},
+  {"path": "/Dioramas/Content/Paks/Dioramas-Wasm.utoc", "url": "Dioramas/Content/Paks/Dioramas-Wasm.utoc", "size": 321900, "sha1": "9956f833546be6a0c9130d351fd4dd2ce6c0dc27"},
+  {"path": "/Dioramas/Content/Paks/global.ucas", "url": "Dioramas/Content/Paks/global.ucas", "size": 16, "sha1": "e129f27c5103bc5cc44bcdf0a15e160d445066ff"},
+  {"path": "/Dioramas/Content/Paks/global.utoc", "url": "Dioramas/Content/Paks/global.utoc", "size": 206, "sha1": "feefe947075479c18ecefc4229e5e36a5e043313"},
+  {"path": "/Dioramas/Content/PipelinePrewarm-SF_WEBGPU_ES3_1.jsonl", "url": "Dioramas/Content/PipelinePrewarm-SF_WEBGPU_ES3_1.jsonl", "size": 192999, "sha1": "e7b0886f64891a7ec0b3344bee57577e6fad7c3c", "tier": "forward"},
+  {"path": "/Engine/Config/StagedBuild_Dioramas.ini", "url": "Engine/Config/StagedBuild_Dioramas.ini", "size": 3, "sha1": "57218c316b6921e2cd61027a2387edc31a2d9471"},
+  {"path": "/Engine/Content/Renderer/TessellationTable.bin", "url": "Engine/Content/Renderer/TessellationTable.bin", "size": 259568, "sha1": "3a3402ca2d3531ab8352c818ea1181288bd78c72"},
+  {"path": "/shell/intro.js", "url": "shell/intro.js", "size": 2389, "sha1": "20ee53217d4c82a41650db6a5cd9b517a45661a7"}
+]

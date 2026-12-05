@@ -1,0 +1,90 @@
+[
+ {
+  "url": "Dioramas/Binaries/Wasm/Dioramas-Wasm-Shipping.js",
+  "size": 257850,
+  "sha1": "a96473e8b2bf24bdf80c6d434a2a5c1be9e77e76",
+  "br": 51043
+ },
+ {
+  "url": "Dioramas/Binaries/Wasm/Dioramas-Wasm-Shipping.wasm",
+  "size": 138833159,
+  "sha1": "ecb7ac3d05307230ace9922ce627869955e45a05",
+  "br": 0,
+  "code": "708132350b4ac03813730ade4c9a9dddf8afa3b2",
+  "parts": [
+   {
+    "url": "Dioramas/Binaries/Wasm/Dioramas-Wasm-Shipping.wasm.0",
+    "sha1": "462158ed1920c0b6d2ff3577dc93b677bfdbaacf"
+   },
+   {
+    "url": "Dioramas/Binaries/Wasm/Dioramas-Wasm-Shipping.wasm.1",
+    "sha1": "0f5d6ec7990bff534850cd68b2b42428f954608d"
+   }
+  ]
+ },
+ {
+  "url": "Dioramas/Content/Paks/Dioramas-Wasm.pak",
+  "size": 9198543,
+  "sha1": "a7bb49144c4d9d9060cf718b03e09ad1040be2d0",
+  "br": 0
+ },
+ {
+  "url": "Dioramas/Content/Paks/Dioramas-Wasm.ucas",
+  "size": 159232544,
+  "sha1": "9059d2181ca4dc94f796044e7887d2b28959ce51",
+  "br": 0,
+  "parts": [
+   {
+    "url": "Dioramas/Content/Paks/Dioramas-Wasm.ucas.0",
+    "sha1": "db27b97b41fe1e5938d0a75242c4697e84be6254"
+   },
+   {
+    "url": "Dioramas/Content/Paks/Dioramas-Wasm.ucas.1",
+    "sha1": "f5bd402a6de8bf9b031d957fdd57963f42350917"
+   }
+  ]
+ },
+ {
+  "url": "Dioramas/Content/Paks/Dioramas-Wasm.utoc",
+  "size": 321900,
+  "sha1": "9956f833546be6a0c9130d351fd4dd2ce6c0dc27",
+  "br": 157887
+ },
+ {
+  "url": "Dioramas/Content/Paks/global.ucas",
+  "size": 16,
+  "sha1": "e129f27c5103bc5cc44bcdf0a15e160d445066ff",
+  "br": 0
+ },
+ {
+  "url": "Dioramas/Content/Paks/global.utoc",
+  "size": 206,
+  "sha1": "feefe947075479c18ecefc4229e5e36a5e043313",
+  "br": 0
+ },
+ {
+  "url": "Dioramas/Content/PipelinePrewarm-SF_WEBGPU_ES3_1.jsonl",
+  "size": 192999,
+  "sha1": "e7b0886f64891a7ec0b3344bee57577e6fad7c3c",
+  "br": 7128,
+  "tier": "forward"
+ },
+ {
+  "url": "Engine/Config/StagedBuild_Dioramas.ini",
+  "size": 3,
+  "sha1": "57218c316b6921e2cd61027a2387edc31a2d9471",
+  "br": 0
+ },
+ {
+  "url": "Engine/Content/Renderer/TessellationTable.bin",
+  "size": 259568,
+  "sha1": "3a3402ca2d3531ab8352c818ea1181288bd78c72",
+  "br": 100032
+ },
+ {
+  "url": "shell/intro.js",
+  "size": 2389,
+  "sha1": "20ee53217d4c82a41650db6a5cd9b517a45661a7",
+  "br": 966
+ }
+]
